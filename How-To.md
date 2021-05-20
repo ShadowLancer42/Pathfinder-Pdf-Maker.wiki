@@ -87,5 +87,10 @@ Melee(1): jaws +9 [+4/-1], Damage 1d6+2 piercing plus Knockdown
 enter attack 2
 Pack Attack The wolf's Strikes deal 1d4 extra damage to creatures within reach of at least two of the wolf's allies.
 ```
+```
+please name your pdf (don't include the .pdf at the end)
+Wolf
+```
+(oh yeah, so that's another problem. I have it set to save things onto my desktop only. I need to fix that lol. So yeah, this thing literally doesn't work yet.)
 
 hopefully that example is helpful to somebody. You'll notice that I somehow forgot to add HP, so you'll have to wait for me to fix that ahah.
